@@ -1,0 +1,21 @@
+#map { 
+    height: 80vh; 
+}
+
+#controls {
+    position: relative;
+    padding: 10px;
+}
+
+.Legend {
+    background: white;
+    padding: 10 px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.legend-colour {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+}
